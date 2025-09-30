@@ -1,0 +1,18 @@
+---
+interface Props {
+  children: Node
+}
+
+const { children } = Astro.props
+---
+
+<a
+    href="#"
+    class={[
+      'text-xl uppercase text-center text-white font-semibold tracking-wide',
+      'py-4 px-8 inline-block align-middle duration-500 bg-orange-600 rounded-full me-2',
+      'hover:bg-orange-700 hover:scale-110 duration-300',
+    ].join(' ')}
+>
+  {children}
+</a>

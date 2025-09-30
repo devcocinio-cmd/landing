@@ -9,6 +9,11 @@
     "astro": "astro"
   },
   "dependencies": {
-    "astro": "^5.14.1"
+    "@iconify-json/mdi": "^1.2.3",
+    "@lucide/astro": "^0.544.0",
+    "@tailwindcss/vite": "^4.1.13",
+    "astro": "^5.14.1",
+    "astro-icon": "^1.1.5",
+    "tailwindcss": "^4.1.13"
   }
 }

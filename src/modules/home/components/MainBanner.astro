@@ -1,0 +1,129 @@
+---
+import { ArrowRight, Sparkles } from '@lucide/astro'
+---
+
+<section class="container py-12">
+  <div class="mx-auto">
+    <div class="grid lg:grid-cols-2 gap-16 items-center">
+      <div class="space-y-10">
+        <div class="inline-flex items-center gap-2 bg-indigo-50 border border-indigo-100 px-4 py-2 rounded-full">
+          <Sparkles class="w-4 h-4 text-indigo-600"/>
+          <span class="text-indigo-700 text-sm font-medium">Potenciado por IA Avanzada</span>
+        </div>
+
+        <h1 class="text-6xl lg:text-7xl font-bold text-slate-900 leading-tight tracking-tight">
+          Eleva tu
+          <span class="block text-transparent bg-clip-text bg-gradient-to-r from-indigo-600 to-purple-600">
+            Restaurante
+          </span>
+          al Futuro
+        </h1>
+
+        <p class="text-xl text-slate-600 leading-relaxed max-w-xl">
+          Automatización inteligente que transforma cada conversación en WhatsApp en oportunidades de negocio. Sin
+          complicaciones, sin errores.
+        </p>
+
+        <div class="flex flex-col sm:flex-row gap-4">
+          <button
+              class="group bg-indigo-600 text-white px-8 py-4 rounded-xl hover:bg-indigo-700 transition-all font-medium shadow-lg shadow-indigo-600/30 hover:shadow-xl hover:shadow-indigo-600/40 flex items-center justify-center gap-2">
+            Iniciar Prueba Gratuita
+            <ArrowRight class="w-5 h-5 group-hover:translate-x-1 transition-transform"/>
+          </button>
+          <button
+              class="border-2 border-slate-200 text-slate-700 px-8 py-4 rounded-xl hover:border-indigo-200 hover:bg-indigo-50 transition-all font-medium">
+            Ver Demostración
+          </button>
+        </div>
+
+        <!--<div class="flex items-center gap-8 pt-6">-->
+        <!--  <div class="flex -space-x-4">-->
+        <!--    {[1, 2, 3, 4, 5].map(() => (-->
+        <!--        <div-->
+        <!--            class="w-11 h-11 rounded-full bg-gradient-to-br from-indigo-400 to-purple-500 border-4 border-white"></div>-->
+        <!--    ))}-->
+        <!--  </div>-->
+        <!--  <div>-->
+        <!--    <p class="text-slate-900 font-semibold text-sm">Más de 800 restaurantes</p>-->
+        <!--    <p class="text-slate-500 text-sm">confiando en nuestra plataforma</p>-->
+        <!--  </div>-->
+        <!--</div>-->
+      </div>
+
+      <div class="relative">
+        <div
+            class="absolute -inset-4 bg-gradient-to-r from-indigo-500 to-purple-500 rounded-3xl opacity-10 blur-3xl"></div>
+        <div
+            class="relative bg-white rounded-3xl shadow-2xl shadow-slate-900/10 border border-slate-200/50 overflow-hidden">
+          <div
+              class="bg-gradient-to-br from-slate-50 to-indigo-50/30 px-6 py-4 border-b border-slate-200/50 flex items-center justify-between">
+            <div class="flex items-center gap-3">
+              <div class="w-3 h-3 rounded-full bg-slate-300"></div>
+              <div class="w-3 h-3 rounded-full bg-slate-300"></div>
+              <div class="w-3 h-3 rounded-full bg-slate-300"></div>
+            </div>
+            <span class="text-xs font-medium text-slate-500">WhatsApp Business</span>
+          </div>
+
+          <div class="p-8 space-y-5">
+            <div class="flex items-start gap-3">
+              <div class="w-8 h-8 rounded-full bg-gradient-to-br from-slate-200 to-slate-300 flex-shrink-0"></div>
+              <div class="flex-1">
+                <div class="bg-slate-100 rounded-2xl rounded-tl-sm p-4 inline-block">
+                  <p class="text-slate-800 text-sm leading-relaxed">Buenos días! Me gustaría hacer un pedido para
+                    llevar</p>
+                </div>
+                <p class="text-xs text-slate-400 mt-1.5">10:32 AM</p>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-3 flex-row-reverse">
+              <div
+                  class="w-8 h-8 rounded-full bg-gradient-to-br from-indigo-600 to-purple-600 flex-shrink-0 flex items-center justify-center">
+                <Sparkles class="w-4 h-4 text-white"/>
+              </div>
+              <div class="flex-1 flex flex-col items-end">
+                <div
+                    class="bg-gradient-to-br from-indigo-600 to-indigo-700 text-white rounded-2xl rounded-tr-sm p-4 inline-block">
+                  <p class="text-sm leading-relaxed">Hola! Será un placer ayudarte. Te comparto nuestro menú especial
+                    del día...</p>
+                </div>
+                <p class="text-xs text-slate-400 mt-1.5">10:32 AM</p>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-3">
+              <div class="w-8 h-8 rounded-full bg-gradient-to-br from-slate-200 to-slate-300 flex-shrink-0"></div>
+              <div class="flex-1">
+                <div class="bg-slate-100 rounded-2xl rounded-tl-sm p-4 inline-block">
+                  <p class="text-slate-800 text-sm leading-relaxed">Perfecto! Quiero 2 ensaladas César</p>
+                </div>
+                <p class="text-xs text-slate-400 mt-1.5">10:33 AM</p>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-3 flex-row-reverse">
+              <div
+                  class="w-8 h-8 rounded-full bg-gradient-to-br from-indigo-600 to-purple-600 flex-shrink-0 flex items-center justify-center">
+                <Sparkles class="w-4 h-4 text-white"/>
+              </div>
+              <div class="flex-1 flex flex-col items-end">
+                <div
+                    class="bg-gradient-to-br from-indigo-600 to-indigo-700 text-white rounded-2xl rounded-tr-sm p-4 inline-block">
+                  <p class="text-sm leading-relaxed">Excelente elección! 2 Ensaladas César</p>
+                </div>
+                <p class="text-xs text-slate-400 mt-1.5">10:33 AM</p>
+              </div>
+            </div>
+
+            <div
+                class="flex items-center gap-2 text-indigo-600 bg-indigo-50 px-4 py-3 rounded-xl border border-indigo-100">
+              <div class="w-2 h-2 bg-indigo-600 rounded-full animate-pulse"></div>
+              <span class="text-sm font-medium">IA procesando pedido...</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

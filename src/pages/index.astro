@@ -1,16 +1,16 @@
 ---
-
+import Layout from '../layouts/Layout.astro'
+import Pricing from '../modules/home/components/Pricing.astro'
+import CtaFinal from '../modules/home/components/CtaFinal.astro'
+import Benefits from '../modules/home/components/Benefits.astro'
+// import HowItWorks from '../modules/home/components/HowItWorks.astro'
+import MainBanner from '../modules/home/components/MainBanner.astro'
 ---
 
-<html lang="en">
-	<head>
-		<meta charset="utf-8" />
-		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-		<meta name="viewport" content="width=device-width" />
-		<meta name="generator" content={Astro.generator} />
-		<title>Astro</title>
-	</head>
-	<body>
-		<h1>Astro</h1>
-	</body>
-</html>
+<Layout title="Premium product">
+  <MainBanner/>
+  <Benefits/>
+  <!--<HowItWorks/>-->
+  <Pricing/>
+  <CtaFinal/>
+</Layout>

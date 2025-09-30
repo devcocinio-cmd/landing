@@ -1,0 +1,67 @@
+---
+import { Icon } from 'astro-icon/components'
+
+const features = [
+  {
+    icon: 'mdi:message-text-outline',
+    title: 'Conversaciones Inteligentes',
+    description: 'IA avanzada que mantiene diálogos naturales y contextuales con tus clientes, entendiendo preferencias y necesidades específicas',
+  },
+  {
+    icon: 'mdi:cog-outline',
+    title: 'Gestión de Menú Dinámica',
+    description: 'Actualiza precios, disponibilidad y productos en tiempo real desde un panel intuitivo y elegante',
+  },
+  {
+    icon: 'mdi:chart-bar',
+    title: 'Analytics Avanzado',
+    description: 'Métricas detalladas sobre pedidos, clientes frecuentes, horarios pico y tendencias de consumo',
+  },
+  {
+    icon: 'mdi:shield-check-outline',
+    title: 'Seguridad Empresarial',
+    description: 'Protección de datos de clientes con encriptación de nivel bancario y cumplimiento GDPR',
+  },
+]
+---
+
+<section id="features" class="container py-24 px-6 lg:px-8">
+  <div class="mx-auto">
+    <div class="text-center space-y-4 mb-20">
+      <div class="inline-flex items-center gap-2 bg-indigo-50 border border-indigo-100 px-4 py-2 rounded-full mb-4">
+        <span class="text-indigo-700 text-sm font-medium">Capacidades</span>
+      </div>
+      <h2 class="text-5xl lg:text-6xl font-bold text-slate-900 tracking-tight">
+        Tecnología de Vanguardia
+      </h2>
+      <p class="text-xl text-slate-600 max-w-xl mx-auto leading-relaxed">
+        Herramienta diseñada para maximizar eficiencia y experiencia del cliente y del restaurante
+      </p>
+    </div>
+
+    <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+      {features.map((feature) => (
+          <div
+              class:list={[
+                'group p-8 rounded-2xl transition-all duration-500 cursor-pointer',
+                'bg-white border border-slate-200 hover:border-indigo-200 hover:shadow-lg',
+              ]}
+          >
+            <div class:list={[
+              'inline-flex items-center justify-center w-12 h-12 rounded-xl mb-6 transition-all',
+              'bg-indigo-100 text-indigo-600 group-hover:bg-indigo-600 group-hover:text-white',
+            ]}>
+              <Icon
+                  name={feature.icon}
+                  class="w-6 h-6 text-blue-500"
+              />
+            </div>
+            <h3 class="text-xl font-semibold mb-3">{feature.title}</h3>
+            <p class="text-sm leading-relaxed text-slate-600">
+              {feature.description}
+            </p>
+          </div>
+        ))}
+    </div>
+  </div>
+</section>
